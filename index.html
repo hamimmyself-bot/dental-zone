@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dental Zone | Dr. Md. Rezowan Rashid | মিরপুর-১, ঢাকা</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Hind Siliguri', 'Plus Jakarta Sans', sans-serif;
+    }
+    .font-en {
+      font-family: 'Plus Jakarta Sans', 'Hind Siliguri', sans-serif;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-purple-100 shadow-sm">
+    <div class="max-w-5xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
+      <a href="#" class="flex items-center gap-2.5">
+        <div class="w-9 h-9 rounded-xl bg-purple-700 text-white flex items-center justify-center font-bold text-lg shadow-sm">
+          DZ
+        </div>
+        <div class="leading-tight">
+          <div class="font-bold text-purple-900 text-base md:text-lg font-en">Dental Zone</div>
+          <div class="text-[11px] text-purple-600 font-medium font-en" data-bn="মিরপুর-১, ঢাকা" data-en="Mirpur-1, Dhaka">মিরপুর-১, ঢাকা</div>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
+        <a href="#services" class="hover:text-purple-700 transition" data-bn="সার্ভিস ও খরচ" data-en="Services">সার্ভিস ও খরচ</a>
+        <a href="#doctor" class="hover:text-purple-700 transition" data-bn="ডাক্তার ও সময়" data-en="Doctor & Time">ডাক্তার ও সময়</a>
+        <a href="#faq" class="hover:text-purple-700 transition" data-bn="জিজ্ঞাসা" data-en="FAQ">জিজ্ঞাসা</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <button id="langToggle" onclick="toggleLanguage()" class="px-3 py-1.5 rounded-lg border border-purple-200 bg-purple-50 text-purple-800 text-xs font-bold hover:bg-purple-100 transition font-en">
+          EN
+        </button>
+        <a href="#booking" class="px-3.5 py-2 rounded-lg bg-purple-700 text-white text-xs md:text-sm font-semibold hover:bg-purple-800 transition shadow-sm" data-bn="সিরিয়াল নিন" data-en="Book Now">
+          সিরিয়াল নিন
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative overflow-hidden bg-gradient-to-br from-purple-900 via-purple-800 to-indigo-900 text-white">
+    <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#ffffff_1px,transparent_1px)] [background-size:20px_20px]"></div>
+    <div class="max-w-5xl mx-auto px-4 py-14 md:py-20 relative z-10">
+      <div class="max-w-2xl">
+        <span class="inline-block px-3 py-1 rounded-full bg-white/15 border border-white/20 text-purple-100 text-xs font-medium mb-4 font-en">
+          Ethical Multi-Speciality Dentistry
+        </span>
+        <h1 class="text-3xl md:text-5xl font-bold leading-tight mb-4" data-bn="নিরাপদ, জীবাণুমুক্ত ও যত্নশীল দাঁতের চিকিৎসা—এখন মিরপুর-১ এ" data-en="Safe, Sterilized & Ethical Dental Care in Mirpur-1, Dhaka">
+          নিরাপদ, জীবাণুমুক্ত ও যত্নশীল দাঁতের চিকিৎসা—এখন মিরপুর-১ এ
+        </h1>
+        <p class="text-purple-100 text-base md:text-lg mb-7 leading-relaxed" data-bn="অভিজ্ঞ ডেন্টাল সার্জন ডা. মো. রেজওয়ান রশিদের তত্ত্বাবধানে আধুনিক ও ব্যথামুক্ত চিকিৎসা। ঘরে বসেই WhatsApp-এ সিরিয়াল নিন।" data-en="Comprehensive dental care under Dr. Md. Rezowan Rashid. Easy appointment booking directly via WhatsApp.">
+          অভিজ্ঞ ডেন্টাল সার্জন ডা. মো. রেজওয়ান রশিদের তত্ত্বাবধানে আধুনিক ও ব্যথামুক্ত চিকিৎসা। ঘরে বসেই WhatsApp-এ সিরিয়াল নিন।
+        </p>
+        <div class="flex flex-wrap gap-3">
+          <a href="#booking" class="px-6 py-3 rounded-xl bg-white text-purple-900 font-bold text-sm md:text-base shadow-lg hover:bg-purple-50 transition flex items-center gap-2" data-bn="WhatsApp-এ সিরিয়াল নিন" data-en="Book on WhatsApp">
+            <span>📲</span> <span>WhatsApp-এ সিরিয়াল নিন</span>
+          </a>
+          <a href="#services" class="px-6 py-3 rounded-xl border border-white/30 bg-white/10 text-white font-semibold text-sm md:text-base hover:bg-white/20 transition" data-bn="সার্ভিস ও খরচ দেখুন" data-en="View Services & Fees">
+            সার্ভিস ও খরচ দেখুন
+          </a>
+        </div>
+
+        <div class="mt-8 pt-6 border-t border-white/15 flex flex-wrap gap-x-6 gap-y-2 text-xs md:text-sm text-purple-100">
+          <div class="flex items-center gap-1.5"><span>✓</span> <span data-bn="BMDC রেজিস্ট্রেশন নং: 4655" data-en="BMDC Reg. No: 4655">BMDC রেজিস্ট্রেশন নং: 4655</span></div>
+          <div class="flex items-center gap-1.5"><span>✓</span> <span data-bn="অটো-ক্লেভ স্টেরিলাইজড যন্ত্রপাতি" data-en="Autoclave Sterilized Tools">অটো-ক্লেভ স্টেরিলাইজড যন্ত্রপাতি</span></div>
+          <div class="flex items-center gap-1.5"><span>✓</span> <span data-bn="সপ্তাহে ৭ দিন খোলা (শুক্রবার শুধু বিকাল)" data-en="Open 7 Days (Fri Evening Only)">সপ্তাহে ৭ দিন খোলা (শুক্রবার শুধু বিকাল)</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services & Pricing -->
+  <section id="services" class="max-w-5xl mx-auto px-4 py-14">
+    <div class="text-center max-w-2xl mx-auto mb-10">
+      <h2 class="text-2xl md:text-3xl font-bold text-purple-950 mb-2" data-bn="সার্ভিস ও আনুমানিক খরচ" data-en="Services & Estimated Fees">সার্ভিস ও আনুমানিক খরচ</h2>
+      <p class="text-slate-600 text-sm md:text-base" data-bn="রোগীর দাঁতের অবস্থা ও পরীক্ষা-নিরীক্ষা অনুযায়ী চূড়ান্ত খরচ নির্ধারিত হবে।" data-en="Final cost depends on clinical examination and tooth condition.">
+        রোগীর দাঁতের অবস্থা ও পরীক্ষা-নিরীক্ষা অনুযায়ী চূড়ান্ত খরচ নির্ধারিত হবে।
+      </p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+      <!-- Card 1 -->
+      <div class="bg-white rounded-2xl p-5 border border-purple-100 shadow-sm hover:shadow-md transition">
+        <div class="text-purple-700 font-bold text-lg mb-1" data-bn="স্কেলিং + পলিশিং (একসাথে)" data-en="Scaling + Polishing (Combo)">স্কেলিং + পলিশিং (একসাথে)</div>
+        <div class="text-2xl font-extrabold text-purple-900 mb-2" data-bn="১,৫০০ ৳" data-en="1,500 BDT">১,৫০০ ৳</div>
+        <p class="text-slate-600 text-sm" data-bn="দাঁতের পাথর পরিষ্কার ও পলিশিং একসাথে—মাড়ির যত্ন ও পরিষ্কার হাসি।" data-en="Combined scaling and polishing package for clean teeth and healthy gums.">দাঁতের পাথর পরিষ্কার ও পলিশিং একসাথে—মাড়ির যত্ন ও পরিষ্কার হাসি।</p>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-white rounded-2xl p-5 border border-purple-100 shadow-sm hover:shadow-md transition">
+        <div class="text-purple-700 font-bold text-lg mb-1" data-bn="রুট ক্যানেল ট্রিটমেন্ট" data-en="Root Canal Treatment">রুট ক্যানেল ট্রিটমেন্ট</div>
+        <div class="text-2xl font-extrabold text-purple-900 mb-2" data-bn="৪,০০০ ৳" data-en="4,000 BDT">৪,০০০ ৳</div>
+        <p class="text-slate-600 text-sm" data-bn="ব্যথামুক্ত পদ্ধতিতে সংক্রমিত দাঁত বাঁচিয়ে রাখার আধুনিক চিকিৎসা।" data-en="Painless procedure to save infected natural teeth.">ব্যথামুক্ত পদ্ধতিতে সংক্রমিত দাঁত বাঁচিয়ে রাখার আধুনিক চিকিৎসা।</p>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-white rounded-2xl p-5 border border-purple-100 shadow-sm hover:shadow-md transition">
+        <div class="text-purple-700 font-bold text-lg mb-1" data-bn="টিথ হোয়াইটেনিং" data-en="Teeth Whitening">টিথ হোয়াইটেনিং</div>
+        <div class="text-2xl font-extrabold text-purple-900 mb-2" data-bn="৪,০০০ ৳" data-en="4,000 BDT">৪,০০০ ৳</div>
+        <p class="text-slate-600 text-sm" data-bn="নিরাপদ পদ্ধতিতে দাঁতের হলদেটে ভাব দূর করে উজ্জ্বলতা ফিরিয়ে আনা।" data-en="Safe whitening treatment for a brighter, confident smile.">নিরাপদ পদ্ধতিতে দাঁতের হলদেটে ভাব দূর করে উজ্জ্বলতা ফিরিয়ে আনা।</p>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="bg-white rounded-2xl p-5 border border-purple-100 shadow-sm hover:shadow-md transition">
+        <div class="text-purple-700 font-bold text-lg mb-1" data-bn="ক্রাউন ও ব্রিজ (ক্যাপ)" data-en="Crown & Bridge">ক্রাউন ও ব্রিজ (ক্যাপ)</div>
+        <div class="text-xl font-extrabold text-purple-900 mb-2" data-bn="৪,০০০ ৳ / ১২,০০০ ৳" data-en="4,000 / 12,000 BDT">৪,০০০ ৳ / ১২,০০০ ৳</div>
+        <p class="text-slate-600 text-sm" data-bn="ম্যাটেরিয়াল ও কোয়ালিটি অনুযায়ী মজবুত ও স্বাভাবিক দেখতে ক্যাপ।" data-en="Durable, natural-looking crowns & bridges by material type.">ম্যাটেরিয়াল ও কোয়ালিটি অনুযায়ী মজবুত ও স্বাভাবিক দেখতে ক্যাপ।</p>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="bg-white rounded-2xl p-5 border border-purple-100 shadow-sm hover:shadow-md transition">
+        <div class="text-purple-700 font-bold text-lg mb-1" data-bn="ফিলিং ও দাঁত তোলা" data-en="Filling & Extraction">ফিলিং ও দাঁত তোলা</div>
+        <div class="text-lg font-extrabold text-purple-900 mb-2" data-bn="কন্ডিশন অনুযায়ী" data-en="Based on Condition">কন্ডিশন অনুযায়ী</div>
+        <p class="text-slate-600 text-sm" data-bn="দাঁতের ক্ষয় বা সমস্যার ধরন দেখে পরীক্ষা সাপেক্ষে চার্জ জানানো হয়।" data-en="Fee is determined after inspecting the specific tooth condition.">দাঁতের ক্ষয় বা সমস্যার ধরন দেখে পরীক্ষা সাপেক্ষে চার্জ জানানো হয়।</p>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="bg-purple-50 rounded-2xl p-5 border border-purple-200 shadow-sm flex flex-col justify-between">
+        <div>
+          <div class="text-purple-800 font-bold text-lg mb-1" data-bn="X-Ray ও অন্যান্য পরীক্ষা" data-en="X-Ray & Diagnostics">X-Ray ও অন্যান্য পরীক্ষা</div>
+          <p class="text-slate-700 text-sm mt-2" data-bn="চেম্বারে নিজস্ব X-Ray সুবিধা নেই; প্রয়োজনে কাছাকাছি নির্ভরযোগ্য ডায়াগনস্টিক সেন্টার থেকে করার নির্দেশনা দেওয়া হয়।" data-en="In-house X-Ray is not available; patients are guided to nearby diagnostic centers when required.">
+            চেম্বারে নিজস্ব X-Ray সুবিধা নেই; প্রয়োজনে কাছাকাছি নির্ভরযোগ্য ডায়াগনস্টিক সেন্টার থেকে করার নির্দেশনা দেওয়া হয়।
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Doctor & Timing -->
+  <section id="doctor" class="bg-white border-y border-purple-100 py-14">
+    <div class="max-w-5xl mx-auto px-4">
+      <div class="grid md:grid-cols-2 gap-8 items-center">
+        <div>
+          <span class="text-purple-700 font-bold text-xs uppercase tracking-wider" data-bn="প্রধান ডেন্টাল সার্জন" data-en="Chief Dental Surgeon">প্রধান ডেন্টাল সার্জন</span>
+          <h2 class="text-2xl md:text-3xl font-bold text-purple-950 mt-1 mb-2 font-en">Dr. Md. Rezowan Rashid</h2>
+          <p class="text-purple-700 font-semibold text-sm md:text-base mb-3 font-en">
+            BDS (CU), MPH (NIPSOM), D-CONSER (CMMH), PGT (OMS)
+          </p>
+          <div class="inline-block px-3 py-1 rounded-lg bg-purple-50 border border-purple-200 text-purple-900 text-xs font-bold mb-4 font-en">
+            BMDC Reg. No. 4655
+          </div>
+          <p class="text-slate-600 text-sm md:text-base leading-relaxed" data-bn="দীর্ঘ অভিজ্ঞতা ও নৈতিক চিকিৎসার মাধ্যমে প্রতিটি রোগীকে সময় নিয়ে সঠিক পরামর্শ ও যত্নশীল সেবা প্রদান করা হয়।" data-en="Committed to ethical, patient-first dentistry with personalized care and clear treatment plans.">
+            দীর্ঘ অভিজ্ঞতা ও নৈতিক চিকিৎসার মাধ্যমে প্রতিটি রোগীকে সময় নিয়ে সঠিক পরামর্শ ও যত্নশীল সেবা প্রদান করা হয়।
+          </p>
+        </div>
+
+        <div class="bg-purple-50 rounded-2xl p-6 border border-purple-200">
+          <h3 class="text-lg font-bold text-purple-950 mb-4 flex items-center gap-2">
+            <span>🕒</span> <span data-bn="চেম্বারের সময়সূচি ও ঠিকানা" data-en="Clinic Timings & Address">চেম্বারের সময়সূচি ও ঠিকানা</span>
+          </h3>
+          <div class="space-y-3 text-sm">
+            <div class="flex justify-between border-b border-purple-200/70 pb-2">
+              <span class="font-semibold text-slate-700" data-bn="শনিবার – বৃহস্পতিবার" data-en="Sat – Thu">শনিবার – বৃহস্পতিবার</span>
+              <span class="font-bold text-purple-900 text-right" data-bn="সকাল ১০টা – দুপুর ১টা<br>বিকাল ৫টা – রাত ১০টা" data-en="10:00 AM – 1:00 PM<br>5:00 PM – 10:00 PM">সকাল ১০টা – দুপুর ১টা<br>বিকাল ৫টা – রাত ১০টা</span>
+            </div>
+            <div class="flex justify-between border-b border-purple-200/70 pb-2">
+              <span class="font-semibold text-slate-700" data-bn="শুক্রবার" data-en="Friday">শুক্রবার</span>
+              <span class="font-bold text-purple-900 text-right" data-bn="সকাল বন্ধ<br>বিকাল ৫টা – রাত ১০টা" data-en="Morning Closed<br>5:00 PM – 10:00 PM">সকাল বন্ধ<br>বিকাল ৫টা – রাত ১০টা</span>
+            </div>
+            <div class="pt-1">
+              <div class="font-semibold text-slate-700 mb-1" data-bn="ঠিকানা:" data-en="Address:">ঠিকানা:</div>
+              <div class="text-slate-800 font-en">19/D/6 (Opposite Shwapno Express), Tolarbagh, Mirpur-1, Dhaka-1216</div>
+            </div>
+            <div class="pt-1">
+              <div class="font-semibold text-slate-700 mb-1" data-bn="যোগাযোগ:" data-en="Contact:">যোগাযোগ:</div>
+              <div class="text-purple-900 font-bold font-en">01849 251057 | 01850 072307</div>
+              <div class="text-slate-600 text-xs font-en mt-0.5">dr.rezowanrashid@gmail.com</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WhatsApp Booking Form -->
+  <section id="booking" class="max-w-3xl mx-auto px-4 py-14">
+    <div class="bg-white rounded-3xl p-6 md:p-8 border border-purple-200 shadow-lg">
+      <div class="text-center mb-6">
+        <h2 class="text-2xl md:text-3xl font-bold text-purple-950" data-bn="WhatsApp-এ সিরিয়াল নিন" data-en="Book Appointment on WhatsApp">WhatsApp-এ সিরিয়াল নিন</h2>
+        <p class="text-slate-600 text-sm mt-1" data-bn="নিচের তথ্য পূরণ করে বাটনে চাপলে সরাসরি চেম্বারের WhatsApp-এ মেসেজ চলে যাবে।" data-en="Fill in the details below to send your booking request directly via WhatsApp.">
+          নিচের তথ্য পূরণ করে বাটনে চাপলে সরাসরি চেম্বারের WhatsApp-এ মেসেজ চলে যাবে।
+        </p>
+      </div>
+
+      <form onsubmit="sendToWhatsApp(event)" class="space-y-4">
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-sm font-semibold text-slate-700 mb-1" data-bn="রোগীর নাম *" data-en="Patient Name *">রোগীর নাম *</label>
+            <input type="text" id="patientName" required placeholder="আপনার নাম লিখুন" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-purple-600">
+          </div>
+          <div>
+            <label class="block text-sm font-semibold text-slate-700 mb-1" data-bn="মোবাইল নম্বর *" data-en="Mobile Number *">মোবাইল নম্বর *</label>
+            <input type="tel" id="patientPhone" required placeholder="01XXXXXXXXX" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-purple-600">
+          </div>
+        </div>
+
+        <div class="grid sm:grid-cols-3 gap-4">
+          <div>
+            <label class="block text-sm font-semibold text-slate-700 mb-1" data-bn="সমস্যা / সার্ভিস" data-en="Service">সমস্যা / সার্ভিস</label>
+            <select id="serviceSelect" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-purple-600 bg-white">
+              <option value="চেকআপ / পরামর্শ">চেকআপ / পরামর্শ</option>
+              <option value="স্কেলিং + পলিশিং কম্বো (১৫০০৳)">স্কেলিং + পলিশিং কম্বো (১৫০০৳)</option>
+              <option value="রুট ক্যানেল (৪০০০৳)">রুট ক্যানেল (৪০০০৳)</option>
+              <option value="টিথ হোয়াইটেনিং (৪০০০৳)">টিথ হোয়াইটেনিং (৪০০০৳)</option>
+              <option value="ক্রাউন ও ব্রিজ">ক্রাউন ও ব্রিজ</option>
+              <option value="ফিলিং / দাঁত তোলা">ফিলিং / দাঁত তোলা</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-sm font-semibold text-slate-700 mb-1" data-bn="পছন্দের তারিখ" data-en="Preferred Date">পছন্দের তারিখ</label>
+            <input type="date" id="preferredDate" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-purple-600">
+          </div>
+          <div>
+            <label class="block text-sm font-semibold text-slate-700 mb-1" data-bn="সময়" data-en="Time Slot">সময়</label>
+            <select id="timeSlot" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-purple-600 bg-white">
+              <option value="বিকাল / সন্ধ্যা (৫টা – ১০টা)">বিকাল / সন্ধ্যা (৫টা – ১০টা)</option>
+              <option value="সকাল (১০টা – ১টা) [শুক্রবার বন্ধ]">সকাল (১০টা – ১টা)</option>
+            </select>
+          </div>
+        </div>
+
+        <button type="submit" class="w-full py-3.5 rounded-xl bg-green-600 hover:bg-green-700 text-white font-bold text-base shadow-md transition flex items-center justify-center gap-2">
+          <span>💬</span> <span data-bn="WhatsApp-এ সিরিয়াল পাঠান" data-en="Send Booking via WhatsApp">WhatsApp-এ সিরিয়াল পাঠান</span>
+        </button>
+        <p class="text-center text-xs text-slate-500" data-bn="চেম্বার থেকে কনফার্মেশন মেসেজ পাওয়ার পর আপনার সিরিয়াল নিশ্চিত হবে।" data-en="Your appointment is confirmed after clinic reply.">
+          চেম্বার থেকে কনফার্মেশন মেসেজ পাওয়ার পর আপনার সিরিয়াল নিশ্চিত হবে।
+        </p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="max-w-3xl mx-auto px-4 pb-16">
+    <h2 class="text-2xl font-bold text-purple-950 text-center mb-6" data-bn="সাধারণ জিজ্ঞাসা" data-en="Frequently Asked Questions">সাধারণ জিজ্ঞাসা</h2>
+    <div class="space-y-3">
+      <div class="bg-white rounded-xl p-4 border border-purple-100">
+        <div class="font-bold text-purple-900 text-sm md:text-base" data-bn="শুক্রবারে কি চেম্বার খোলা থাকে?" data-en="Is the clinic open on Fridays?">শুক্রবারে কি চেম্বার খোলা থাকে?</div>
+        <p class="text-slate-600 text-sm mt-1" data-bn="হ্যাঁ, শুক্রবারে শুধু সকালে বন্ধ থাকে। বিকাল ৫টা থেকে রাত ১০টা পর্যন্ত চেম্বার খোলা থাকে।" data-en="Yes, Friday morning is closed, and evening hours are 5:00 PM to 10:00 PM.">হ্যাঁ, শুক্রবারে শুধু সকালে বন্ধ থাকে। বিকাল ৫টা থেকে রাত ১০টা পর্যন্ত চেম্বার খোলা থাকে।</p>
+      </div>
+      <div class="bg-white rounded-xl p-4 border border-purple-100">
+        <div class="font-bold text-purple-900 text-sm md:text-base" data-bn="এখানে কি X-Ray করা যায়?" data-en="Is X-Ray available at the clinic?">এখানে কি X-Ray করা যায়?</div>
+        <p class="text-slate-600 text-sm mt-1" data-bn="চেম্বারে নিজস্ব X-Ray মেশিন নেই। প্রয়োজন হলে ডাক্তার কাছাকাছি ডায়াগনস্টিক সেন্টার থেকে X-Ray করার পরামর্শ দেন।" data-en="In-house X-Ray is not available. If needed, the doctor guides you to a nearby diagnostic center.">চেম্বারে নিজস্ব X-Ray মেশিন নেই। প্রয়োজন হলে ডাক্তার কাছাকাছি ডায়াগনস্টিক সেন্টার থেকে X-Ray করার পরামর্শ দেন।</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-purple-950 text-purple-100 py-8 text-center text-sm px-4">
+    <div class="font-bold text-white text-lg font-en">Dental Zone</div>
+    <div class="text-purple-200 text-xs mt-1 font-en">Ethical Multi-Speciality Dentistry | 19/D/6 (Opposite Shwapno Express), Tolarbagh, Mirpur-1, Dhaka-1216</div>
+    <div class="text-purple-300 text-xs mt-3 font-en">Hotlines: 01849 251057, 01850 072307 | Email: dr.rezowanrashid@gmail.com</div>
+    <div class="text-purple-400 text-[11px] mt-4">Demo preview prepared for Dr. Md. Rezowan Rashid</div>
+  </footer>
+
+  <script>
+    let currentLang = 'bn';
+    function toggleLanguage() {
+      currentLang = currentLang === 'bn' ? 'en' : 'bn';
+      document.getElementById('langToggle').innerText = currentLang === 'bn' ? 'EN' : 'বাংলা';
+      document.querySelectorAll('[data-bn]').forEach(el => {
+        el.innerHTML = el.getAttribute(`data-${currentLang}`);
+      });
+    }
+
+    function sendToWhatsApp(e) {
+      e.preventDefault();
+      const name = document.getElementById('patientName').value.trim();
+      const phone = document.getElementById('patientPhone').value.trim();
+      const service = document.getElementById('serviceSelect').value;
+      const date = document.getElementById('preferredDate').value || 'নির্ধারিত নয়';
+      const slot = document.getElementById('timeSlot').value;
+
+      const text = `আসসালামু আলাইকুম, Dental Zone-এ সিরিয়াল নিতে চাই।\n\nরোগীর নাম: ${name}\nমোবাইল: ${phone}\nসার্ভিস: ${service}\nতারিখ: ${date}\nসময়: ${slot}`;
+      const url = `https://wa.me/8801849251057?text=${encodeURIComponent(text)}`;
+      window.open(url, '_blank');
+    }
+  </script>
+</body>
+</html>
